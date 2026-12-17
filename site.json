@@ -179,6 +179,13 @@
           "desc": "Gleam で書かれた Nostr リレー実装。"
         },
         {
+          "icon": "🪿",
+          "name": "Goose Nostr Relay",
+          "path": "wss://goose-nostr-relay.compile-error.net",
+          "url": "https://goose-nostr-relay.compile-error.net/",
+          "desc": "Goose で書かれた Nostr リレー実装。"
+        },
+        {
           "icon": "🐍",
           "name": "Lisp Nostr Relay",
           "path": "wss://lisp-nostr-relay.compile-error.net",
