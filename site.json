@@ -457,6 +457,13 @@
           "desc": "リプライに応じて Binance のデータから暗号通貨のチャート画像を生成して返します。"
         },
         {
+          "icon": "🗑️",
+          "name": "nostr-dm-backup-delete",
+          "path": "github.com/mattn/nostr-dm-backup-delete",
+          "url": "https://github.com/mattn/nostr-dm-backup-delete",
+          "desc": "NIP-04 / NIP-17 の DM を手元にバックアップしてから、リレーに削除をリクエストします。"
+        },
+        {
           "icon": "🕵️",
           "name": "nostr-fushinsha-summary",
           "path": "github.com/mattn/nostr-fushinsha-summary",
