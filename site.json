@@ -477,6 +477,13 @@
       "style": "cards",
       "items": [
         {
+          "icon": "🦔",
+          "name": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
+          "path": "Zenn — 2026年12月17日",
+          "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
+          "desc": ""
+        },
+        {
           "icon": "🐦‍⬛",
           "name": "誰でも作れる Nostr リレーサーバの作り方",
           "path": "Zenn — 2025年12月8日",
